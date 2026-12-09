@@ -2,8 +2,8 @@ class Steward < Formula
   desc "Show only the build/lint diagnostics a pull request touches"
   homepage "https://github.com/marosoaie/swift-steward"
   url "https://github.com/marosoaie/swift-steward.git",
-      tag:      "v0.5.2",
-      revision: "d4dfa58c663def8f6356952b6a2569848aba6875"
+      tag:      "v0.6.0",
+      revision: "cc959a915357d074a0fbd3d5ca139f2717a8124e"
   license "MIT"
   # swift-steward restarted at 0.1.0 after 2.0.0; the scheme lets `brew upgrade` take it.
   version_scheme 1
